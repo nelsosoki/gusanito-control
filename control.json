@@ -1,11 +1,13 @@
 {
-  "emitido": 1796898287,
+  "emitido": 1796898304,
   "codigos_revocados": [],
   "version": 1,
   "paquete_url": "https://raw.githubusercontent.com/nelsosoki/gusanito-control/main/gusanito.paquete",
-  "revocados": [],
+  "revocados": [
+    "d77d817e5fa04ac73ff4d6b1"
+  ],
   "gracia_dias": 7,
   "mensaje": "",
-  "actualizado": "2026-12-10 05:24",
-  "firma": "imlTTSt5F3ssrip6hGvN4nZNsVgIVJ0bryOXw8JsMbSGvhI9LGgQGV6WdeOoAgfKOMBCCKtSf18+k6Qs5DrTAA=="
+  "actualizado": "2026-12-10 05:25",
+  "firma": "m5GXMM/jdwlzMozu3zbgOdeO+/P419esBvGxYbA8U71IfN0fdpnFEkJLbJOIGweZh9jRge+JGbvgUk6r8fqzCQ=="
 }
