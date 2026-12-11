@@ -1,24 +1,14 @@
 {
-  "emitido": 1796996240,
+  "emitido": 1797007326,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
   "base_url": "",
   "base_sha": "",
-  "equipos": {
-    "d77d817e5fa04ac73ff4d6b1": {
-      "nuevo_camion": {
-        "scs": "gm_nuevo_camion.scs",
-        "url": "https://github.com/nelsosoki/gusanito-control/releases/download/paquetes/extra_nuevo_camion.paquete",
-        "sha": "d8400c77c908fa32348871403ef548724fa0c52fbb15d31de95ea19602761151",
-        "clave_env": "fD+sv6vJQYz/DQ8aCpR6Yttcr0N1FmrfIHdfl8GWGow=",
-        "nombre": "nuevo camion"
-      }
-    }
-  },
+  "equipos": {},
   "revocados": [],
   "gracia_dias": 7,
   "mensaje": "",
-  "actualizado": "2026-12-11 08:37",
-  "firma": "PVYyzynLo8plvojGfRaXagB3/gO7IrOR1LZHOdYoATea4+7oWCriK5GUfpr2y87w1iJoDWjuekWQWAlxVGysAg=="
+  "actualizado": "2026-12-11 11:42",
+  "firma": "PnQ4s620j3SJXX9oVeoI/66h5/FnRG4I6PSxTyotTOJbO8RGSiaAIULPu1/Nk3oMcZm07H7uaTj2y1ywlj8/BQ=="
 }
