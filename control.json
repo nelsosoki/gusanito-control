@@ -1,24 +1,14 @@
 {
-  "emitido": 1797007995,
+  "emitido": 1797008168,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
   "base_url": "",
   "base_sha": "",
-  "equipos": {
-    "71b78ce564e13e96a784191f": {
-      "npu": {
-        "scs": "gm_npu.scs",
-        "url": "https://github.com/nelsosoki/gusanito-control/releases/download/paquetes/extra_npu.paquete",
-        "sha": "a41855c5cdbef15920a891b66a76d57fe98a832d20b2652a11178579638416d2",
-        "clave_env": "mHgerzluSIuc0hDdQfPDbsXgAgc5K4FLBSt7bxE1Ink=",
-        "nombre": "NPU"
-      }
-    }
-  },
+  "equipos": {},
   "revocados": [],
   "gracia_dias": 7,
   "mensaje": "",
-  "actualizado": "2026-12-11 11:53",
-  "firma": "Ssz29Nkh11GDgsYVOYMI9oM8zOJ+PDva4zOURfVviS+r45ca208TaPfWEKUAZ+hIIxcFXlJs1AHbpwdZ2tfGDw=="
+  "actualizado": "2026-12-11 11:56",
+  "firma": "t43UZm+raGT1eUEVymg5A1UbXSAaRf/Hmwt2qZ9DiGnS688TJe0s46GhSdk8tFeZdmZIQm4fKVYVBkHo3RolCg=="
 }
