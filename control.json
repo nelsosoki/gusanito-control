@@ -1,5 +1,5 @@
 {
-  "emitido": 1797027329,
+  "emitido": 1797027421,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -7,11 +7,10 @@
   "base_sha": "",
   "equipos": {},
   "revocados": [
-    "d77d817e5fa04ac73ff4d6b1",
     "71b78ce564e13e96a784191f"
   ],
   "gracia_dias": 7,
   "mensaje": "",
-  "actualizado": "2026-12-11 17:15",
-  "firma": "0QapcNfzh9kqgm3Del5heKpsj2PJwcXrMgrD2e2aZoeR0zokyzeR46nh7FeAt1OIHXMykZgTACnUMRp1ETLcBg=="
+  "actualizado": "2026-12-11 17:17",
+  "firma": "GpGsVvo6xvtByODH7w1I8R4ut5aQCrc1H/plGs0zdL0ITgfo7MDxcu1YJOn+z3sHxeS5Fxayedi7X372wyMWDQ=="
 }
