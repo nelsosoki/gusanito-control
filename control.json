@@ -1,16 +1,14 @@
 {
-  "emitido": 1797028017,
+  "emitido": 1797028019,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
   "base_url": "",
   "base_sha": "",
   "equipos": {},
-  "revocados": [
-    "71b78ce564e13e96a784191f"
-  ],
+  "revocados": [],
   "gracia_dias": 7,
   "mensaje": "",
   "actualizado": "2026-12-11 17:26",
-  "firma": "LFzkeRk7weCVrrYRmWUQWXzLMdxXiD0LLd2pFhHivV0zcF+0PiaROeFQVLQ4goy7npLafXqhUTSYhvuHqm7VDA=="
+  "firma": "wGj6Si1K1SYr6CG/QRjyFIal2lxlZwtEB0tTCmkFHtxM40TJ9BM2TjqOoArOeeDnIMK6xK//U6c9KPQKsAphCg=="
 }
