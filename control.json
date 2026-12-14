@@ -1,5 +1,5 @@
 {
-  "emitido": 1797266382,
+  "emitido": 1797266470,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -9,14 +9,7 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [
-    {
-      "id": "a1797266229",
-      "fecha": "2026-12-14",
-      "titulo": "Aviso",
-      "texto": "ya viene el nuevo remolque"
-    }
-  ],
+  "avisos": [],
   "vitrina": [
     {
       "id": "remolque_piscina_de_pelotas",
@@ -31,6 +24,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 11:39",
-  "firma": "BswhTMcQR3QRs1T/wqE3Xc1iB6eINQjNL6sB/Z39iZ9UngRgcrfQ+BaoeJZaipz40GVbDUysL9G3HVTN/34BCg=="
+  "actualizado": "2026-12-14 11:41",
+  "firma": "bdXc2zxu+xpKdwXKn6BBiGICzshMvZ3N7Dl4fkQUdxObDkxTVE3zUp6oEHPb2DA/uDERyByFad6IZfOwqSoyDg=="
 }
