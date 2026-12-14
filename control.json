@@ -1,21 +1,11 @@
 {
-  "emitido": 1797289877,
+  "emitido": 1797289925,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
   "base_url": "",
   "base_sha": "",
-  "equipos": {
-    "96094d60d30def4340a22bef": {
-      "remolque": {
-        "scs": "gm_remolque.scs",
-        "url": "https://github.com/nelsosoki/gusanito-control/releases/download/paquetes/extra_remolque.paquete",
-        "sha": "ab800936595b2cb3daa38e0cb89c7ad4bda62a97407ca85d353c509c8d6ad5b3",
-        "clave_env": "EpQiDLgOS71cG/z7rRMR7cn75WPBprj3jd1cgj7Er9Q=",
-        "nombre": "remolque"
-      }
-    }
-  },
+  "equipos": {},
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
@@ -41,6 +31,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 18:11",
-  "firma": "pnRZzdZdgxK5VXyJat0FkyVe5yaz+ha8hYmctku6hJJT31YPYX3l6/oT7BwV1ouOJZtBGvf/xFQ7pnUdz7ioCw=="
+  "actualizado": "2026-12-14 18:12",
+  "firma": "VioYsFtAITGF/mXkW7ehePn60TRlGfRZDwoXXNadJpJnSdCuvn+SmzoAhaVFF5Hp9hiJxcJpnVH4KJsB/uvuDA=="
 }
