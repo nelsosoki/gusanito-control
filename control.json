@@ -1,5 +1,5 @@
 {
-  "emitido": 1797269883,
+  "emitido": 1797269913,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -9,7 +9,14 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [],
+  "avisos": [
+    {
+      "id": "a1797269913",
+      "fecha": "2026-12-14",
+      "titulo": "Kino",
+      "texto": "hola, estoy trabajando en un nuevo remolque :)"
+    }
+  ],
   "vitrina": [
     {
       "id": "remolque_piscina_de_pelotas",
@@ -25,5 +32,5 @@
     }
   ],
   "actualizado": "2026-12-14 12:38",
-  "firma": "2vQteL5N76Oa8MyuYnPwTYJl/sUhleBpUBDT4yIT5ccesyWsWfO3eHAJbFcS7ksLMeMFaytvIYn1nFKpntzGBA=="
+  "firma": "NlvoDEs5HRqdSLPaiEuqQXPSmH4Z7fX7VCXjbN7vM+jkj37lP/AAYsZ6eksI40FSGrhjCiK1xXnRy4EHlIp2Aw=="
 }
