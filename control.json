@@ -1,5 +1,5 @@
 {
-  "emitido": 1797274954,
+  "emitido": 1797289003,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -9,7 +9,14 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [],
+  "avisos": [
+    {
+      "id": "a1797289003",
+      "fecha": "2026-12-14",
+      "titulo": "Aviso",
+      "texto": "cuanto me amash?"
+    }
+  ],
   "vitrina": [
     {
       "id": "remolque_piscina_de_pelotas",
@@ -24,6 +31,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 14:02",
-  "firma": "3wW+z6ulTDQEy58FpiJ4IkCwI3hw5Ucigpu2jbt+z5aBc4pSJbIHY3cF+VK3a83NLqCsHks0PYGf3pmZDV7hAw=="
+  "actualizado": "2026-12-14 17:56",
+  "firma": "PVSUc/ZN7YuNacOlSAk/Oe/rGBdASV/zHsFzQw6SxrwLAIzDugGG/bosP35u4RXNGoy6HIo/FTMlKk9LVOyoCA=="
 }
