@@ -1,5 +1,5 @@
 {
-  "emitido": 1797193419,
+  "emitido": 1797262571,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -7,8 +7,16 @@
   "base_sha": "",
   "equipos": {},
   "revocados": [],
-  "gracia_dias": 7,
+  "gracia_dias": 3,
   "mensaje": "",
-  "actualizado": "2026-12-13 15:23",
-  "firma": "yNcmD/4gfTrrVmPuvFrlfNpUZw+MxmdpQElxxBOGlK9E4yYOrWhm3wQs1ncjwrh00MtXdO9gE1FBLpMiFgYPBw=="
+  "avisos": [
+    {
+      "id": "a1797262571",
+      "fecha": "2026-12-14",
+      "titulo": "Aviso",
+      "texto": "hola"
+    }
+  ],
+  "actualizado": "2026-12-14 10:36",
+  "firma": "9Cm5law/DeiuLH09Nwt7lBxqd6lt5nP0QDKB1PYww5i0m/5t3G4lk0vf0MKZLPYeBFXVgIiJbwcmOTCE77X7CA=="
 }
