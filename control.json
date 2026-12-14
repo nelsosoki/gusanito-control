@@ -1,5 +1,5 @@
 {
-  "emitido": 1797274814,
+  "emitido": 1797274879,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -19,16 +19,6 @@
   ],
   "vitrina": [
     {
-      "id": "hola",
-      "nombre": "hola",
-      "desc": "",
-      "precio": "foto",
-      "estado": "proximamente",
-      "fotos": [
-        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/hola_1.jpg"
-      ]
-    },
-    {
       "id": "remolque_piscina_de_pelotas",
       "nombre": "Remolque Piscina de Pelotas",
       "desc": "",
@@ -41,6 +31,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 14:00",
-  "firma": "XhaX215f9O1mKfwTg3nxJ1VTldT4Z1Mor51JxCCRHm6lKp8XWmFrsiX6McHFGJG9POrekUmgtpCYe4y28bt/Ag=="
+  "actualizado": "2026-12-14 14:01",
+  "firma": "b8HEXffQPEF0AqQSeNrJi+WO0cOcO6LIhJ7t0TPxfxzA0OzAF+3ILrxa75ogoo72Pk9Pwn54dA6bT0peksiCBg=="
 }
