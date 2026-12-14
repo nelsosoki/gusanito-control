@@ -1,5 +1,5 @@
 {
-  "emitido": 1797263021,
+  "emitido": 1797263026,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -15,14 +15,8 @@
       "fecha": "2026-12-14",
       "titulo": "Aviso",
       "texto": "ya se empezo a trabajar en un nuevo remolque"
-    },
-    {
-      "id": "a1797262571",
-      "fecha": "2026-12-14",
-      "titulo": "Aviso",
-      "texto": "hola"
     }
   ],
   "actualizado": "2026-12-14 10:43",
-  "firma": "Ga3QBXI3ALaMmNRB4Y37UnS1Pi54bd6HOSD6DbRTbLNa8RiXJx5os2NXFAwNVdqH8v6pDWU1QLCiR2YnKf9rBg=="
+  "firma": "n2rO6AQL6H0VY0ZLrQN9WFOZpfMnNavsVQ/eOV9sgX4C694nnvcDGtDduEKrvwX3kTCculdK3VhQMBJ1fs92Ag=="
 }
