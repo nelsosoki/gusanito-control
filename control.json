@@ -1,12 +1,14 @@
 {
-  "emitido": 1797266470,
+  "emitido": 1797266547,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
   "base_url": "",
   "base_sha": "",
   "equipos": {},
-  "revocados": [],
+  "revocados": [
+    "d77d817e5fa04ac73ff4d6b1"
+  ],
   "gracia_dias": 3,
   "mensaje": "",
   "avisos": [],
@@ -24,6 +26,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 11:41",
-  "firma": "bdXc2zxu+xpKdwXKn6BBiGICzshMvZ3N7Dl4fkQUdxObDkxTVE3zUp6oEHPb2DA/uDERyByFad6IZfOwqSoyDg=="
+  "actualizado": "2026-12-14 11:42",
+  "firma": "rATRRq/5BAw2XZfkM2EFGWmB+u186Q0Jt5hI3tx5JE3VZdE+gSY1JNGNxCcK6KP/LiG/E0+Vn3jEGwC8NwGBDw=="
 }
