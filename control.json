@@ -1,21 +1,11 @@
 {
-  "emitido": 1797269615,
+  "emitido": 1797269723,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
   "base_url": "",
   "base_sha": "",
-  "equipos": {
-    "d77d817e5fa04ac73ff4d6b1": {
-      "buseta": {
-        "scs": "gm_buseta.scs",
-        "url": "https://github.com/nelsosoki/gusanito-control/releases/download/paquetes/extra_buseta.paquete",
-        "sha": "89e15e6ed6cd7b9be9c9627bcb564610f72b89a62a10c82c53c79f4c24bdb87e",
-        "clave_env": "E2w2Nd2FKCqIYIc+NWhd2waJaLkshVF4tYwDyk29O4o=",
-        "nombre": "buseta"
-      }
-    }
-  },
+  "equipos": {},
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
@@ -34,6 +24,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 12:33",
-  "firma": "lvaj0xBKtcVT25gkUvxXJxAPDWN3dhT0DcyiOrO0VuCj/DQNVpMgGybCHpPOvwKGQtTc969nhUP7LUaSpq13CQ=="
+  "actualizado": "2026-12-14 12:35",
+  "firma": "eU/BUcuXJycRXx10wmAhFoq70ngCwdsBHmenTPKbvQD9bVG8cTzPPn0631lfS+7ATQMGFQjm5D+ys6QUzIMZAA=="
 }
