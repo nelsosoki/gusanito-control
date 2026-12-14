@@ -1,5 +1,5 @@
 {
-  "emitido": 1797266188,
+  "emitido": 1797266229,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -9,7 +9,14 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [],
+  "avisos": [
+    {
+      "id": "a1797266229",
+      "fecha": "2026-12-14",
+      "titulo": "Aviso",
+      "texto": "ya viene el nuevo remolque"
+    }
+  ],
   "vitrina": [
     {
       "id": "sa",
@@ -34,6 +41,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 11:36",
-  "firma": "F6ZoHysacyrUlgzirU4c/qberyVuPvXBM6QN9plvaqyCl+H2m8cn+D2ZYGCOYIKG3XGSUqreUEUV6FaTZXU8BA=="
+  "actualizado": "2026-12-14 11:37",
+  "firma": "aYt17gZ2ouIc8hj2l/ST4qr+51LYEjnyWblVZLFei1gzSjxQbNAbLR17CqZHwuVJl25RaNcvKBS6GBvqSwuMAw=="
 }
