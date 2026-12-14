@@ -1,5 +1,5 @@
 {
-  "emitido": 1797266277,
+  "emitido": 1797266328,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -19,6 +19,18 @@
   ],
   "vitrina": [
     {
+      "id": "remolque_piscina_de_pelotas",
+      "nombre": "Remolque Piscina de Pelotas",
+      "desc": "",
+      "precio": "",
+      "estado": "proximamente",
+      "fotos": [
+        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/remolque_piscina_de_pelotas_1.jpg",
+        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/remolque_piscina_de_pelotas_2.jpg",
+        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/remolque_piscina_de_pelotas_3.jpg"
+      ]
+    },
+    {
       "id": "remolque_jaula_de_juegos",
       "nombre": "Remolque Jaula de Juegos",
       "desc": "Jaula de juegos infantiles para el gusanito: tobogan, piscina de pelotas y estructura de escalada. Techo de feria con bombillas de colores y rotulo de PELIGRO. Chasis de doble eje con planta electrica.",
@@ -31,6 +43,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 11:37",
-  "firma": "ngspK1HPgG/33wLixK3gCnnlDMg1wg4bWQPdb3NvLPBjmF55/7HdlVQIjnIKIK4uJ7cI49vhpN+3n4ItjVmQDg=="
+  "actualizado": "2026-12-14 11:38",
+  "firma": "ybj2LUgSaYQ70Z/ZQyu0NEqhdPhj94T26TvwZCAnwZ8FepM/2psI2yP1WNrDODTC+F5JPVU+XsTxpjK4SJfsCQ=="
 }
