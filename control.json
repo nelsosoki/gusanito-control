@@ -1,5 +1,5 @@
 {
-  "emitido": 1797262571,
+  "emitido": 1797263021,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -7,9 +7,15 @@
   "base_sha": "",
   "equipos": {},
   "revocados": [],
-  "gracia_dias": 3,
+  "gracia_dias": 7,
   "mensaje": "",
   "avisos": [
+    {
+      "id": "a1797263021",
+      "fecha": "2026-12-14",
+      "titulo": "Aviso",
+      "texto": "ya se empezo a trabajar en un nuevo remolque"
+    },
     {
       "id": "a1797262571",
       "fecha": "2026-12-14",
@@ -17,6 +23,6 @@
       "texto": "hola"
     }
   ],
-  "actualizado": "2026-12-14 10:36",
-  "firma": "9Cm5law/DeiuLH09Nwt7lBxqd6lt5nP0QDKB1PYww5i0m/5t3G4lk0vf0MKZLPYeBFXVgIiJbwcmOTCE77X7CA=="
+  "actualizado": "2026-12-14 10:43",
+  "firma": "Ga3QBXI3ALaMmNRB4Y37UnS1Pi54bd6HOSD6DbRTbLNa8RiXJx5os2NXFAwNVdqH8v6pDWU1QLCiR2YnKf9rBg=="
 }
