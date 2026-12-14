@@ -1,5 +1,5 @@
 {
-  "emitido": 1797265459,
+  "emitido": 1797266188,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -11,6 +11,16 @@
   "mensaje": "",
   "avisos": [],
   "vitrina": [
+    {
+      "id": "sa",
+      "nombre": "sa",
+      "desc": "",
+      "precio": "",
+      "estado": "proximamente",
+      "fotos": [
+        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/sa_1.jpg"
+      ]
+    },
     {
       "id": "remolque_jaula_de_juegos",
       "nombre": "Remolque Jaula de Juegos",
@@ -24,6 +34,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 11:24",
-  "firma": "5BK38MVoWhZRmYsmkFBZY4JmFYeDYPdIi9id6/909HSoktkR1JYcwhzrQ7CxQjK3hMdkAvQs+vPlnDQLApDtAg=="
+  "actualizado": "2026-12-14 11:36",
+  "firma": "F6ZoHysacyrUlgzirU4c/qberyVuPvXBM6QN9plvaqyCl+H2m8cn+D2ZYGCOYIKG3XGSUqreUEUV6FaTZXU8BA=="
 }
