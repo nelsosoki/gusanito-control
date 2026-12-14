@@ -1,5 +1,5 @@
 {
-  "emitido": 1797274744,
+  "emitido": 1797274752,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -9,7 +9,14 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [],
+  "avisos": [
+    {
+      "id": "a1797274752",
+      "fecha": "2026-12-14",
+      "titulo": "Aviso",
+      "texto": "te amo nicole"
+    }
+  ],
   "vitrina": [
     {
       "id": "remolque_piscina_de_pelotas",
@@ -25,5 +32,5 @@
     }
   ],
   "actualizado": "2026-12-14 13:59",
-  "firma": "xMdo0qrbypCGD7iWDO2Of4R4EPsL3S5l/u8/UlQqKW6yMawehMjfZH9r5LVVMk2+FVS52tBY5QwMqYvl6PCDDQ=="
+  "firma": "p0Hq4FwaDWXnL2KNNPtVYplm0IOzIMC9n8NyPLE7YQB5XtJk+5OY84zH1SOiK/8SvBCMYRPP7hrd9YWcpLwQBg=="
 }
