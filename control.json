@@ -1,5 +1,5 @@
 {
-  "emitido": 1797359329,
+  "emitido": 1797359404,
   "codigos_revocados": [],
   "version": 2,
   "version_base": 2,
@@ -11,7 +11,14 @@
   ],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [],
+  "avisos": [
+    {
+      "id": "a1797359404",
+      "fecha": "2026-12-15",
+      "titulo": "para bastigo",
+      "texto": "don bastigo perdio ingles"
+    }
+  ],
   "vitrina": [
     {
       "id": "remolque_piscina_de_pelotas",
@@ -26,6 +33,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-15 13:28",
-  "firma": "b0/TkHxY7Lj87pV1APXqwdcNLLkpNwop5Q0YiLj5lhUTFCcrznq/fE5IYaFayZJvDBUgUD2lm6bzxcEmpz7vCQ=="
+  "actualizado": "2026-12-15 13:30",
+  "firma": "WSm0H33BHYQBlLoYB9n2zabkWbbb6k5O8wqJq2Z2/WeSgmGULAWKzMkfHfBuHBw+Zt6YYis1gTnGe6zhS4a+Bg=="
 }
