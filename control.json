@@ -1,5 +1,5 @@
 {
-  "emitido": 1797330145,
+  "emitido": 1797330157,
   "codigos_revocados": [],
   "version": 2,
   "version_base": 2,
@@ -9,14 +9,7 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [
-    {
-      "id": "a1797289142",
-      "fecha": "2026-12-14",
-      "titulo": "Aviso",
-      "texto": "te amo muto muto muuuto"
-    }
-  ],
+  "avisos": [],
   "vitrina": [
     {
       "id": "remolque_piscina_de_pelotas",
@@ -32,5 +25,5 @@
     }
   ],
   "actualizado": "2026-12-15 05:22",
-  "firma": "PzOetEuFfGzBOjtTbYzk58afrd5ax/Fug4GUCwnf+u7xL4VL+f5RlZNgLGBMDAz3aaC0mhY+xVwGyLc/pcTqAg=="
+  "firma": "vLzMkBq/J8LqAfgAvjkU9kXSwJHauR0ZPs8cuR7zJTYcwX9cQMb3oo9Dn68CYvniDV6f4ldI034my0qsAMv3DQ=="
 }
