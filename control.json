@@ -1,5 +1,5 @@
 {
-  "emitido": 1797297831,
+  "emitido": 1797297894,
   "codigos_revocados": [],
   "version": 1,
   "version_base": 1,
@@ -21,6 +21,16 @@
   ],
   "vitrina": [
     {
+      "id": "para_am_am",
+      "nombre": "para ñam ñam",
+      "desc": "",
+      "precio": "",
+      "estado": "disponible",
+      "fotos": [
+        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/para_am_am_1.jpg"
+      ]
+    },
+    {
       "id": "remolque_piscina_de_pelotas",
       "nombre": "Remolque Piscina de Pelotas",
       "desc": "",
@@ -33,6 +43,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14 20:23",
-  "firma": "nIqXc+pBqiV7qDcUMh5wpFh+3BO9mrlLzzOunDgtWIoKL+XUzKZDyayNg6F7YQbh+Ko0wGGWUpjF5YPHQRluAA=="
+  "actualizado": "2026-12-14 20:24",
+  "firma": "dia5LWTV3y9vbyJgdc+kPyh6xG0e2rfyu5LUa4YL+dTUc8awVIFjt8DTEI9TpDK8n38l6W7+Iwq6mpsG70rNCg=="
 }
