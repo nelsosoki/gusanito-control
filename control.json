@@ -1,14 +1,12 @@
 {
-  "emitido": 1797331244,
+  "emitido": 1797332702,
   "codigos_revocados": [],
   "version": 2,
   "version_base": 2,
   "base_url": "https://github.com/nelsosoki/gusanito-control/releases/download/paquetes/gusanito_v2.paquete",
   "base_sha": "3542f8a2c30726303c05f2253b4e80f98cf1408258d57fcc8afbe92866d2bf94",
   "equipos": {},
-  "revocados": [
-    "d77d817e5fa04ac73ff4d6b1"
-  ],
+  "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
   "avisos": [],
@@ -26,6 +24,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-15 05:40",
-  "firma": "zu95maOxHOknC64885PjUlAcLO/vIDsGUaCq+YYR+yj5Z2upYfRIZJ/L8UuFN0BwwEnsbhGu8KsW3FxLBKP+CA=="
+  "actualizado": "2026-12-15 06:05",
+  "firma": "+75V2KsLu3HV1KJVH95iqOgMtxV3VbjFRkqKMkOCbuDdLOztMXP88PixgOlBCWJaXQYzKVZZWphEXJWSpIRACg=="
 }
