@@ -1,10 +1,10 @@
 {
-  "emitido": 1797418753,
+  "emitido": 1797419374,
   "codigos_revocados": [],
-  "version": 8,
-  "version_base": 8,
-  "base_url": "https://github.com/nelsosoki/gusanito-control/releases/download/paquetes/gusanito_v8.paquete",
-  "base_sha": "e6a33abd143ac1dcef5f7aff92c98699f3de279475550d756ceae4e498fe5f3a",
+  "version": 9,
+  "version_base": 9,
+  "base_url": "https://github.com/nelsosoki/gusanito-control/releases/download/paquetes/gusanito_v9.paquete",
+  "base_sha": "8a21e907e08f8fb6e9dd93b382a842e8dcd82b2b05a13b9915eb57c6ac65c756",
   "equipos": {},
   "revocados": [],
   "gracia_dias": 3,
@@ -31,6 +31,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-16 05:59",
-  "firma": "eWUM4Uh+mSuvfsVfIl4J3RXWdDYKoXUVD7dk/HYAcfx5UO0WIxrLpH53xB2x3+wKjXwt8hHSbn/kA4FKfhnfBQ=="
+  "actualizado": "2026-12-16 06:09",
+  "firma": "DdbPMzX4bTJ2TcjQRgDyx0fUvhNzrcg9Lr6F6egxh5F3IA7K5UEhWj1h/Bw7WaB594mco66SJNLix7ewgy5BBg=="
 }
