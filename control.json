@@ -1,5 +1,5 @@
 {
-  "emitido": 1797415774,
+  "emitido": 1797415804,
   "codigos_revocados": [],
   "version": 3,
   "version_base": 3,
@@ -9,7 +9,14 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [],
+  "avisos": [
+    {
+      "id": "a1797415804",
+      "fecha": "2026-12-16",
+      "titulo": "Kino",
+      "texto": "Se solucionaron bugs"
+    }
+  ],
   "vitrina": [
     {
       "id": "remolque_piscina_de_pelotas",
@@ -24,6 +31,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-16 05:09",
-  "firma": "H/Vf2sdUnqsaWJUNzFNsEqkYnk2AfIBZJ8+YtWbEJEcSsHgiUfhg/nQ1oA656D/G/jlk9FfmS0xhCNeWu1cdDw=="
+  "actualizado": "2026-12-16 05:10",
+  "firma": "q2UEEp/HnJxUYvLTP3T/y644sU/ZQqpw0buof+BH0/yfL+zHyO7rvR3kYXXi42g5gis1rfcY6BVYVTGIJA4dDQ=="
 }
