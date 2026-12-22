@@ -1,5 +1,5 @@
 {
-  "emitido": 1797936398,
+  "emitido": 1797936402,
   "codigos_revocados": [],
   "version": 11,
   "version_base": 11,
@@ -9,7 +9,14 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [],
+  "avisos": [
+    {
+      "id": "a1797936402",
+      "fecha": "2026-12-22",
+      "titulo": "Aviso",
+      "texto": "EL Nuevo Gusanito Ya esta aqui, ESCRIBEME PARA ADQUIRIRLO. (REVISA LA SECCION DE NOVEDADES MAS ABAJO)"
+    }
+  ],
   "vitrina": [
     {
       "id": "cabezal_gusanita",
@@ -37,5 +44,5 @@
     }
   ],
   "actualizado": "2026-12-22 05:46",
-  "firma": "rNm1LuyCkeR/P2mWhANjJ9tNXeGTzopRhTISOzzsv3IlyFG2cg2aWY+2taV4vC6/EZyWW+5MqEgQdlmorbf3Bg=="
+  "firma": "3JARbmbDnAS0qQomFIdRBIVgEcWqYOhhd2pT4riTTzuFI1NpQrdxdmq0ws1/j+r6PmSdRf+xi/tg+vR2Lr2SBg=="
 }
