@@ -1,5 +1,5 @@
 {
-  "emitido": 1797716044,
+  "emitido": 1797936209,
   "codigos_revocados": [],
   "version": 11,
   "version_base": 11,
@@ -11,6 +11,18 @@
   "mensaje": "",
   "avisos": [],
   "vitrina": [
+    {
+      "id": "cabezal_gusanita",
+      "nombre": "Cabezal Gusanita",
+      "desc": "",
+      "precio": "",
+      "estado": "disponible",
+      "fotos": [
+        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/cabezal_gusanita_1.jpg",
+        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/cabezal_gusanita_2.jpg",
+        "https://github.com/nelsosoki/gusanito-control/releases/download/vitrina/cabezal_gusanita_3.jpg"
+      ]
+    },
     {
       "id": "remolque_piscina_de_pelotas",
       "nombre": "Remolque Piscina de Pelotas",
@@ -24,6 +36,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-19 16:34",
-  "firma": "2jcQuBKdajQRFinL01Dzs8y77Buscrxk2GmPt4joqrhDt3QjJFdcPCTIS7rt38PU0bZYFuxHAxurCCO1/an2CQ=="
+  "actualizado": "2026-12-22 05:43",
+  "firma": "bStrWTVp2XzOw0bhGsnE5wb/ejgcA8+ZRlpyu1rhUiS69fT0JrfhsP2owTZZlBllukL9bcXvLI9b8GD4BEqeCg=="
 }
