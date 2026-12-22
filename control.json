@@ -1,5 +1,5 @@
 {
-  "emitido": 1797936273,
+  "emitido": 1797936398,
   "codigos_revocados": [],
   "version": 11,
   "version_base": 11,
@@ -9,14 +9,7 @@
   "revocados": [],
   "gracia_dias": 3,
   "mensaje": "",
-  "avisos": [
-    {
-      "id": "a1797936273",
-      "fecha": "2026-12-22",
-      "titulo": "Kino",
-      "texto": "El Nuevo gusanito ya esta aqui, ESCRIBEME PARA ADQUIRIRLO!"
-    }
-  ],
+  "avisos": [],
   "vitrina": [
     {
       "id": "cabezal_gusanita",
@@ -43,6 +36,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-22 05:44",
-  "firma": "lwSP6jGG4lbATRxsICtf4t4wUjHeIvcyV8qflWZgFb5ew2Sbfl3SzrnSAqWFp5ltdqbKBm9xeEQ88U9CcRr0BA=="
+  "actualizado": "2026-12-22 05:46",
+  "firma": "rNm1LuyCkeR/P2mWhANjJ9tNXeGTzopRhTISOzzsv3IlyFG2cg2aWY+2taV4vC6/EZyWW+5MqEgQdlmorbf3Bg=="
 }
